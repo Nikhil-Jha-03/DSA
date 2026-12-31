@@ -1,7 +1,7 @@
 import java.util.HashMap;
 import java.util.Map;
 
-public class Abc {
+public class FindCenterofStarGraph_1791 {
 
     static public int findCenter(int[][] edges) {
         // very slow
